@@ -1,0 +1,4106 @@
+{
+  "jokers": {
+    "j_joker": {
+      "key": "j_joker",
+      "name": "Joker",
+      "order": 1,
+      "rarity": 1,
+      "cost": 2,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Mult",
+      "config": {
+        "mult": 4
+      }
+    },
+    "j_greedy_joker": {
+      "key": "j_greedy_joker",
+      "name": "Greedy Joker",
+      "order": 2,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Suit Mult",
+      "config": {
+        "extra": {
+          "s_mult": 3,
+          "suit": "Diamonds"
+        }
+      }
+    },
+    "j_lusty_joker": {
+      "key": "j_lusty_joker",
+      "name": "Lusty Joker",
+      "order": 3,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Suit Mult",
+      "config": {
+        "extra": {
+          "s_mult": 3,
+          "suit": "Hearts"
+        }
+      }
+    },
+    "j_wrathful_joker": {
+      "key": "j_wrathful_joker",
+      "name": "Wrathful Joker",
+      "order": 4,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Suit Mult",
+      "config": {
+        "extra": {
+          "s_mult": 3,
+          "suit": "Spades"
+        }
+      }
+    },
+    "j_gluttenous_joker": {
+      "key": "j_gluttenous_joker",
+      "name": "Gluttonous Joker",
+      "order": 5,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Suit Mult",
+      "config": {
+        "extra": {
+          "s_mult": 3,
+          "suit": "Clubs"
+        }
+      }
+    },
+    "j_jolly": {
+      "key": "j_jolly",
+      "name": "Jolly Joker",
+      "order": 6,
+      "rarity": 1,
+      "cost": 3,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Type Mult",
+      "config": {
+        "t_mult": 8,
+        "type": "Pair"
+      }
+    },
+    "j_zany": {
+      "key": "j_zany",
+      "name": "Zany Joker",
+      "order": 7,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Type Mult",
+      "config": {
+        "t_mult": 12,
+        "type": "Three of a Kind"
+      }
+    },
+    "j_mad": {
+      "key": "j_mad",
+      "name": "Mad Joker",
+      "order": 8,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Type Mult",
+      "config": {
+        "t_mult": 10,
+        "type": "Two Pair"
+      }
+    },
+    "j_crazy": {
+      "key": "j_crazy",
+      "name": "Crazy Joker",
+      "order": 9,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Type Mult",
+      "config": {
+        "t_mult": 12,
+        "type": "Straight"
+      }
+    },
+    "j_droll": {
+      "key": "j_droll",
+      "name": "Droll Joker",
+      "order": 10,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Type Mult",
+      "config": {
+        "t_mult": 10,
+        "type": "Flush"
+      }
+    },
+    "j_sly": {
+      "key": "j_sly",
+      "name": "Sly Joker",
+      "order": 11,
+      "rarity": 1,
+      "cost": 3,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "t_chips": 50,
+        "type": "Pair"
+      }
+    },
+    "j_wily": {
+      "key": "j_wily",
+      "name": "Wily Joker",
+      "order": 12,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "t_chips": 100,
+        "type": "Three of a Kind"
+      }
+    },
+    "j_clever": {
+      "key": "j_clever",
+      "name": "Clever Joker",
+      "order": 13,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "t_chips": 80,
+        "type": "Two Pair"
+      }
+    },
+    "j_devious": {
+      "key": "j_devious",
+      "name": "Devious Joker",
+      "order": 14,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "t_chips": 100,
+        "type": "Straight"
+      }
+    },
+    "j_crafty": {
+      "key": "j_crafty",
+      "name": "Crafty Joker",
+      "order": 15,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "t_chips": 80,
+        "type": "Flush"
+      }
+    },
+    "j_half": {
+      "key": "j_half",
+      "name": "Half Joker",
+      "order": 16,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Hand Size Mult",
+      "config": {
+        "extra": {
+          "mult": 20,
+          "size": 3
+        }
+      }
+    },
+    "j_stencil": {
+      "key": "j_stencil",
+      "name": "Joker Stencil",
+      "order": 17,
+      "rarity": 2,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Hand Size Mult",
+      "config": {}
+    },
+    "j_four_fingers": {
+      "key": "j_four_fingers",
+      "name": "Four Fingers",
+      "order": 18,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_mime": {
+      "key": "j_mime",
+      "name": "Mime",
+      "order": 19,
+      "rarity": 2,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Hand card double",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_credit_card": {
+      "key": "j_credit_card",
+      "name": "Credit Card",
+      "order": 20,
+      "rarity": 1,
+      "cost": 1,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Credit",
+      "config": {
+        "extra": 20
+      }
+    },
+    "j_ceremonial": {
+      "key": "j_ceremonial",
+      "name": "Ceremonial Dagger",
+      "order": 21,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "mult": 0
+      }
+    },
+    "j_banner": {
+      "key": "j_banner",
+      "name": "Banner",
+      "order": 22,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Discard Chips",
+      "config": {
+        "extra": 30
+      }
+    },
+    "j_mystic_summit": {
+      "key": "j_mystic_summit",
+      "name": "Mystic Summit",
+      "order": 23,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "No Discard Mult",
+      "config": {
+        "extra": {
+          "mult": 15,
+          "d_remaining": 0
+        }
+      }
+    },
+    "j_marble": {
+      "key": "j_marble",
+      "name": "Marble Joker",
+      "order": 24,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Stone card hands",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_loyalty_card": {
+      "key": "j_loyalty_card",
+      "name": "Loyalty Card",
+      "order": 25,
+      "rarity": 2,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "1 in 10 mult",
+      "config": {
+        "extra": {
+          "Xmult": 4,
+          "every": 5,
+          "remaining": "5 remaining"
+        }
+      }
+    },
+    "j_8_ball": {
+      "key": "j_8_ball",
+      "name": "8 Ball",
+      "order": 26,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Spawn Tarot",
+      "config": {
+        "extra": 4
+      }
+    },
+    "j_misprint": {
+      "key": "j_misprint",
+      "name": "Misprint",
+      "order": 27,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Random Mult",
+      "config": {
+        "extra": {
+          "max": 23,
+          "min": 0
+        }
+      }
+    },
+    "j_dusk": {
+      "key": "j_dusk",
+      "name": "Dusk",
+      "order": 28,
+      "rarity": 2,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_raised_fist": {
+      "key": "j_raised_fist",
+      "name": "Raised Fist",
+      "order": 29,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Socialized Mult",
+      "config": {}
+    },
+    "j_chaos": {
+      "key": "j_chaos",
+      "name": "Chaos the Clown",
+      "order": 30,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Bonus Rerolls",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_fibonacci": {
+      "key": "j_fibonacci",
+      "name": "Fibonacci",
+      "order": 31,
+      "rarity": 2,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Card Mult",
+      "config": {
+        "extra": 8
+      }
+    },
+    "j_steel_joker": {
+      "key": "j_steel_joker",
+      "name": "Steel Joker",
+      "order": 32,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Steel Card Buff",
+      "config": {
+        "extra": 0.2
+      }
+    },
+    "j_scary_face": {
+      "key": "j_scary_face",
+      "name": "Scary Face",
+      "order": 33,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Scary Face Cards",
+      "config": {
+        "extra": 30
+      }
+    },
+    "j_abstract": {
+      "key": "j_abstract",
+      "name": "Abstract Joker",
+      "order": 34,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Joker Mult",
+      "config": {
+        "extra": 3
+      }
+    },
+    "j_delayed_grat": {
+      "key": "j_delayed_grat",
+      "name": "Delayed Gratification",
+      "order": 35,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Discard dollars",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_hack": {
+      "key": "j_hack",
+      "name": "Hack",
+      "order": 36,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Low Card double",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_pareidolia": {
+      "key": "j_pareidolia",
+      "name": "Pareidolia",
+      "order": 37,
+      "rarity": 2,
+      "cost": 5,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "All face cards",
+      "config": {}
+    },
+    "j_gros_michel": {
+      "key": "j_gros_michel",
+      "name": "Gros Michel",
+      "order": 38,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": false,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "odds": 6,
+          "mult": 15
+        }
+      }
+    },
+    "j_even_steven": {
+      "key": "j_even_steven",
+      "name": "Even Steven",
+      "order": 39,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Even Card Buff",
+      "config": {
+        "extra": 4
+      }
+    },
+    "j_odd_todd": {
+      "key": "j_odd_todd",
+      "name": "Odd Todd",
+      "order": 40,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Odd Card Buff",
+      "config": {
+        "extra": 31
+      }
+    },
+    "j_scholar": {
+      "key": "j_scholar",
+      "name": "Scholar",
+      "order": 41,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Ace Buff",
+      "config": {
+        "extra": {
+          "mult": 4,
+          "chips": 20
+        }
+      }
+    },
+    "j_business": {
+      "key": "j_business",
+      "name": "Business Card",
+      "order": 42,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Face Card dollar Chance",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_supernova": {
+      "key": "j_supernova",
+      "name": "Supernova",
+      "order": 43,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Hand played mult",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_ride_the_bus": {
+      "key": "j_ride_the_bus",
+      "name": "Ride the Bus",
+      "order": 44,
+      "rarity": 1,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_space": {
+      "key": "j_space",
+      "name": "Space Joker",
+      "order": 45,
+      "rarity": 2,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Upgrade Hand chance",
+      "config": {
+        "extra": 4
+      }
+    },
+    "j_egg": {
+      "key": "j_egg",
+      "name": "Egg",
+      "order": 46,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 3
+      }
+    },
+    "j_burglar": {
+      "key": "j_burglar",
+      "name": "Burglar",
+      "order": 47,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 3
+      }
+    },
+    "j_blackboard": {
+      "key": "j_blackboard",
+      "name": "Blackboard",
+      "order": 48,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 3
+      }
+    },
+    "j_runner": {
+      "key": "j_runner",
+      "name": "Runner",
+      "order": 49,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": {
+          "chips": 0,
+          "chip_mod": 15
+        }
+      }
+    },
+    "j_ice_cream": {
+      "key": "j_ice_cream",
+      "name": "Ice Cream",
+      "order": 50,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": false,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "chips": 100,
+          "chip_mod": 5
+        }
+      }
+    },
+    "j_dna": {
+      "key": "j_dna",
+      "name": "DNA",
+      "order": 51,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_splash": {
+      "key": "j_splash",
+      "name": "Splash",
+      "order": 52,
+      "rarity": 1,
+      "cost": 3,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_blue_joker": {
+      "key": "j_blue_joker",
+      "name": "Blue Joker",
+      "order": 53,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_sixth_sense": {
+      "key": "j_sixth_sense",
+      "name": "Sixth Sense",
+      "order": 54,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_constellation": {
+      "key": "j_constellation",
+      "name": "Constellation",
+      "order": 55,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": 0.1,
+        "Xmult": 1
+      }
+    },
+    "j_hiker": {
+      "key": "j_hiker",
+      "name": "Hiker",
+      "order": 56,
+      "rarity": 2,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 5
+      }
+    },
+    "j_faceless": {
+      "key": "j_faceless",
+      "name": "Faceless Joker",
+      "order": 57,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "dollars": 5,
+          "faces": 3
+        }
+      }
+    },
+    "j_green_joker": {
+      "key": "j_green_joker",
+      "name": "Green Joker",
+      "order": 58,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": {
+          "hand_add": 1,
+          "discard_sub": 1
+        }
+      }
+    },
+    "j_superposition": {
+      "key": "j_superposition",
+      "name": "Superposition",
+      "order": 59,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_todo_list": {
+      "key": "j_todo_list",
+      "name": "To Do List",
+      "order": 60,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "dollars": 4,
+          "poker_hand": "High Card"
+        }
+      }
+    },
+    "j_cavendish": {
+      "key": "j_cavendish",
+      "name": "Cavendish",
+      "order": 61,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": false,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "odds": 1000,
+          "Xmult": 3
+        }
+      }
+    },
+    "j_card_sharp": {
+      "key": "j_card_sharp",
+      "name": "Card Sharp",
+      "order": 62,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "Xmult": 3
+        }
+      }
+    },
+    "j_red_card": {
+      "key": "j_red_card",
+      "name": "Red Card",
+      "order": 63,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": 3
+      }
+    },
+    "j_madness": {
+      "key": "j_madness",
+      "name": "Madness",
+      "order": 64,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": 0.5
+      }
+    },
+    "j_square": {
+      "key": "j_square",
+      "name": "Square Joker",
+      "order": 65,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": {
+          "chips": 0,
+          "chip_mod": 4
+        }
+      }
+    },
+    "j_seance": {
+      "key": "j_seance",
+      "name": "Seance",
+      "order": 66,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "poker_hand": "Straight Flush"
+        }
+      }
+    },
+    "j_riff_raff": {
+      "key": "j_riff_raff",
+      "name": "Riff-raff",
+      "order": 67,
+      "rarity": 1,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_vampire": {
+      "key": "j_vampire",
+      "name": "Vampire",
+      "order": 68,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": 0.1,
+        "Xmult": 1
+      }
+    },
+    "j_shortcut": {
+      "key": "j_shortcut",
+      "name": "Shortcut",
+      "order": 69,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_hologram": {
+      "key": "j_hologram",
+      "name": "Hologram",
+      "order": 70,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": 0.25,
+        "Xmult": 1
+      }
+    },
+    "j_vagabond": {
+      "key": "j_vagabond",
+      "name": "Vagabond",
+      "order": 71,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 4
+      }
+    },
+    "j_baron": {
+      "key": "j_baron",
+      "name": "Baron",
+      "order": 72,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 1.5
+      }
+    },
+    "j_cloud_9": {
+      "key": "j_cloud_9",
+      "name": "Cloud 9",
+      "order": 73,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_rocket": {
+      "key": "j_rocket",
+      "name": "Rocket",
+      "order": 74,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": {
+          "dollars": 1,
+          "increase": 2
+        }
+      }
+    },
+    "j_obelisk": {
+      "key": "j_obelisk",
+      "name": "Obelisk",
+      "order": 75,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": 0.2,
+        "Xmult": 1
+      }
+    },
+    "j_midas_mask": {
+      "key": "j_midas_mask",
+      "name": "Midas Mask",
+      "order": 76,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_luchador": {
+      "key": "j_luchador",
+      "name": "Luchador",
+      "order": 77,
+      "rarity": 2,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": false,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_photograph": {
+      "key": "j_photograph",
+      "name": "Photograph",
+      "order": 78,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_gift": {
+      "key": "j_gift",
+      "name": "Gift Card",
+      "order": 79,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_turtle_bean": {
+      "key": "j_turtle_bean",
+      "name": "Turtle Bean",
+      "order": 80,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": false,
+      "eternal_compat": false,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "h_size": 5,
+          "h_mod": 1
+        }
+      }
+    },
+    "j_erosion": {
+      "key": "j_erosion",
+      "name": "Erosion",
+      "order": 81,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 4
+      }
+    },
+    "j_reserved_parking": {
+      "key": "j_reserved_parking",
+      "name": "Reserved Parking",
+      "order": 82,
+      "rarity": 1,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "odds": 2,
+          "dollars": 1
+        }
+      }
+    },
+    "j_mail": {
+      "key": "j_mail",
+      "name": "Mail-In Rebate",
+      "order": 83,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 5
+      }
+    },
+    "j_to_the_moon": {
+      "key": "j_to_the_moon",
+      "name": "To the Moon",
+      "order": 84,
+      "rarity": 2,
+      "cost": 5,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_hallucination": {
+      "key": "j_hallucination",
+      "name": "Hallucination",
+      "order": 85,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_fortune_teller": {
+      "key": "j_fortune_teller",
+      "name": "Fortune Teller",
+      "order": 86,
+      "rarity": 1,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_juggler": {
+      "key": "j_juggler",
+      "name": "Juggler",
+      "order": 87,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Hand Size",
+      "config": {
+        "h_size": 1
+      }
+    },
+    "j_drunkard": {
+      "key": "j_drunkard",
+      "name": "Drunkard",
+      "order": 88,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Discard Size",
+      "config": {
+        "d_size": 1
+      }
+    },
+    "j_stone": {
+      "key": "j_stone",
+      "name": "Stone Joker",
+      "order": 89,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Stone Card Buff",
+      "config": {
+        "extra": 25
+      }
+    },
+    "j_golden": {
+      "key": "j_golden",
+      "name": "Golden Joker",
+      "order": 90,
+      "rarity": 1,
+      "cost": 6,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Bonus dollars",
+      "config": {
+        "extra": 4
+      }
+    },
+    "j_lucky_cat": {
+      "key": "j_lucky_cat",
+      "name": "Lucky Cat",
+      "order": 91,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "Xmult": 1,
+        "extra": 0.25
+      }
+    },
+    "j_baseball": {
+      "key": "j_baseball",
+      "name": "Baseball Card",
+      "order": 92,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 1.5
+      }
+    },
+    "j_bull": {
+      "key": "j_bull",
+      "name": "Bull",
+      "order": 93,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_diet_cola": {
+      "key": "j_diet_cola",
+      "name": "Diet Cola",
+      "order": 94,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": false,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_trading": {
+      "key": "j_trading",
+      "name": "Trading Card",
+      "order": 95,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 3
+      }
+    },
+    "j_flash": {
+      "key": "j_flash",
+      "name": "Flash Card",
+      "order": 96,
+      "rarity": 2,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": 2,
+        "mult": 0
+      }
+    },
+    "j_popcorn": {
+      "key": "j_popcorn",
+      "name": "Popcorn",
+      "order": 97,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": false,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "mult": 20,
+        "extra": 4
+      }
+    },
+    "j_trousers": {
+      "key": "j_trousers",
+      "name": "Spare Trousers",
+      "order": 98,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_ancient": {
+      "key": "j_ancient",
+      "name": "Ancient Joker",
+      "order": 99,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 1.5
+      }
+    },
+    "j_ramen": {
+      "key": "j_ramen",
+      "name": "Ramen",
+      "order": 100,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": false,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "Xmult": 2,
+        "extra": 0.01
+      }
+    },
+    "j_walkie_talkie": {
+      "key": "j_walkie_talkie",
+      "name": "Walkie Talkie",
+      "order": 101,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "chips": 10,
+          "mult": 4
+        }
+      }
+    },
+    "j_selzer": {
+      "key": "j_selzer",
+      "name": "Seltzer",
+      "order": 102,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": false,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 10
+      }
+    },
+    "j_castle": {
+      "key": "j_castle",
+      "name": "Castle",
+      "order": 103,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": {
+          "chips": 0,
+          "chip_mod": 3
+        }
+      }
+    },
+    "j_smiley": {
+      "key": "j_smiley",
+      "name": "Smiley Face",
+      "order": 104,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 5
+      }
+    },
+    "j_campfire": {
+      "key": "j_campfire",
+      "name": "Campfire",
+      "order": 105,
+      "rarity": 3,
+      "cost": 9,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 0.25
+      }
+    },
+    "j_ticket": {
+      "key": "j_ticket",
+      "name": "Golden Ticket",
+      "order": 106,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "dollars for Gold cards",
+      "config": {
+        "extra": 4
+      }
+    },
+    "j_mr_bones": {
+      "key": "j_mr_bones",
+      "name": "Mr. Bones",
+      "order": 107,
+      "rarity": 2,
+      "cost": 5,
+      "blueprint_compat": false,
+      "eternal_compat": false,
+      "perishable_compat": true,
+      "effect": "Prevent Death",
+      "config": {}
+    },
+    "j_acrobat": {
+      "key": "j_acrobat",
+      "name": "Acrobat",
+      "order": 108,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Shop size",
+      "config": {
+        "extra": 3
+      }
+    },
+    "j_sock_and_buskin": {
+      "key": "j_sock_and_buskin",
+      "name": "Sock and Buskin",
+      "order": 109,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Face card double",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_swashbuckler": {
+      "key": "j_swashbuckler",
+      "name": "Swashbuckler",
+      "order": 110,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Set Mult",
+      "config": {
+        "mult": 1
+      }
+    },
+    "j_troubadour": {
+      "key": "j_troubadour",
+      "name": "Troubadour",
+      "order": 111,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Hand Size, Plays",
+      "config": {
+        "extra": {
+          "h_size": 2,
+          "h_plays": -1
+        }
+      }
+    },
+    "j_certificate": {
+      "key": "j_certificate",
+      "name": "Certificate",
+      "order": 112,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_smeared": {
+      "key": "j_smeared",
+      "name": "Smeared Joker",
+      "order": 113,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_throwback": {
+      "key": "j_throwback",
+      "name": "Throwback",
+      "order": 114,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 0.25
+      }
+    },
+    "j_hanging_chad": {
+      "key": "j_hanging_chad",
+      "name": "Hanging Chad",
+      "order": 115,
+      "rarity": 1,
+      "cost": 4,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_rough_gem": {
+      "key": "j_rough_gem",
+      "name": "Rough Gem",
+      "order": 116,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_bloodstone": {
+      "key": "j_bloodstone",
+      "name": "Bloodstone",
+      "order": 117,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "odds": 2,
+          "Xmult": 1.5
+        }
+      }
+    },
+    "j_arrowhead": {
+      "key": "j_arrowhead",
+      "name": "Arrowhead",
+      "order": 118,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 50
+      }
+    },
+    "j_onyx_agate": {
+      "key": "j_onyx_agate",
+      "name": "Onyx Agate",
+      "order": 119,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 7
+      }
+    },
+    "j_glass": {
+      "key": "j_glass",
+      "name": "Glass Joker",
+      "order": 120,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "Glass Card",
+      "config": {
+        "extra": 0.75,
+        "Xmult": 1
+      }
+    },
+    "j_ring_master": {
+      "key": "j_ring_master",
+      "name": "Showman",
+      "order": 121,
+      "rarity": 2,
+      "cost": 5,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_flower_pot": {
+      "key": "j_flower_pot",
+      "name": "Flower Pot",
+      "order": 122,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 3
+      }
+    },
+    "j_blueprint": {
+      "key": "j_blueprint",
+      "name": "Blueprint",
+      "order": 123,
+      "rarity": 3,
+      "cost": 10,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Copycat",
+      "config": {}
+    },
+    "j_wee": {
+      "key": "j_wee",
+      "name": "Wee Joker",
+      "order": 124,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": false,
+      "effect": "",
+      "config": {
+        "extra": {
+          "chips": 0,
+          "chip_mod": 8
+        }
+      }
+    },
+    "j_merry_andy": {
+      "key": "j_merry_andy",
+      "name": "Merry Andy",
+      "order": 125,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "d_size": 3,
+        "h_size": -1
+      }
+    },
+    "j_oops": {
+      "key": "j_oops",
+      "name": "Oops! All 6s",
+      "order": 126,
+      "rarity": 2,
+      "cost": 4,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_idol": {
+      "key": "j_idol",
+      "name": "The Idol",
+      "order": 127,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_seeing_double": {
+      "key": "j_seeing_double",
+      "name": "Seeing Double",
+      "order": 128,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "X1.5 Mult club 7",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_matador": {
+      "key": "j_matador",
+      "name": "Matador",
+      "order": 129,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 8
+      }
+    },
+    "j_hit_the_road": {
+      "key": "j_hit_the_road",
+      "name": "Hit the Road",
+      "order": 130,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Jack Discard Effect",
+      "config": {
+        "extra": 0.5
+      }
+    },
+    "j_duo": {
+      "key": "j_duo",
+      "name": "The Duo",
+      "order": 131,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "X1.5 Mult",
+      "config": {
+        "Xmult": 2,
+        "type": "Pair"
+      }
+    },
+    "j_trio": {
+      "key": "j_trio",
+      "name": "The Trio",
+      "order": 132,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "X2 Mult",
+      "config": {
+        "Xmult": 3,
+        "type": "Three of a Kind"
+      }
+    },
+    "j_family": {
+      "key": "j_family",
+      "name": "The Family",
+      "order": 133,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "X3 Mult",
+      "config": {
+        "Xmult": 4,
+        "type": "Four of a Kind"
+      }
+    },
+    "j_order": {
+      "key": "j_order",
+      "name": "The Order",
+      "order": 134,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "X3 Mult",
+      "config": {
+        "Xmult": 3,
+        "type": "Straight"
+      }
+    },
+    "j_tribe": {
+      "key": "j_tribe",
+      "name": "The Tribe",
+      "order": 135,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "X3 Mult",
+      "config": {
+        "Xmult": 2,
+        "type": "Flush"
+      }
+    },
+    "j_stuntman": {
+      "key": "j_stuntman",
+      "name": "Stuntman",
+      "order": 136,
+      "rarity": 3,
+      "cost": 7,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "h_size": 2,
+          "chip_mod": 250
+        }
+      }
+    },
+    "j_invisible": {
+      "key": "j_invisible",
+      "name": "Invisible Joker",
+      "order": 137,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": false,
+      "eternal_compat": false,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_brainstorm": {
+      "key": "j_brainstorm",
+      "name": "Brainstorm",
+      "order": 138,
+      "rarity": 3,
+      "cost": 10,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Copycat",
+      "config": {}
+    },
+    "j_satellite": {
+      "key": "j_satellite",
+      "name": "Satellite",
+      "order": 139,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_shoot_the_moon": {
+      "key": "j_shoot_the_moon",
+      "name": "Shoot the Moon",
+      "order": 140,
+      "rarity": 1,
+      "cost": 5,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 13
+      }
+    },
+    "j_drivers_license": {
+      "key": "j_drivers_license",
+      "name": "Driver's License",
+      "order": 141,
+      "rarity": 3,
+      "cost": 7,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 3
+      }
+    },
+    "j_cartomancer": {
+      "key": "j_cartomancer",
+      "name": "Cartomancer",
+      "order": 142,
+      "rarity": 2,
+      "cost": 6,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "Tarot Buff",
+      "config": {}
+    },
+    "j_astronomer": {
+      "key": "j_astronomer",
+      "name": "Astronomer",
+      "order": 143,
+      "rarity": 2,
+      "cost": 8,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_burnt": {
+      "key": "j_burnt",
+      "name": "Burnt Joker",
+      "order": 144,
+      "rarity": 3,
+      "cost": 8,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "h_size": 0,
+        "extra": 4
+      }
+    },
+    "j_bootstraps": {
+      "key": "j_bootstraps",
+      "name": "Bootstraps",
+      "order": 145,
+      "rarity": 2,
+      "cost": 7,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "mult": 2,
+          "dollars": 5
+        }
+      }
+    },
+    "j_caino": {
+      "key": "j_caino",
+      "name": "Caino",
+      "order": 146,
+      "rarity": 4,
+      "cost": 20,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 1
+      }
+    },
+    "j_triboulet": {
+      "key": "j_triboulet",
+      "name": "Triboulet",
+      "order": 147,
+      "rarity": 4,
+      "cost": 20,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": 2
+      }
+    },
+    "j_yorick": {
+      "key": "j_yorick",
+      "name": "Yorick",
+      "order": 148,
+      "rarity": 4,
+      "cost": 20,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {
+        "extra": {
+          "xmult": 1,
+          "discards": 23
+        }
+      }
+    },
+    "j_chicot": {
+      "key": "j_chicot",
+      "name": "Chicot",
+      "order": 149,
+      "rarity": 4,
+      "cost": 20,
+      "blueprint_compat": false,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    },
+    "j_perkeo": {
+      "key": "j_perkeo",
+      "name": "Perkeo",
+      "order": 150,
+      "rarity": 4,
+      "cost": 20,
+      "blueprint_compat": true,
+      "eternal_compat": true,
+      "perishable_compat": true,
+      "effect": "",
+      "config": {}
+    }
+  },
+  "vouchers": {
+    "v_overstock_norm": {
+      "key": "v_overstock_norm",
+      "name": "Overstock",
+      "order": 1,
+      "cost": 10,
+      "requires": [],
+      "config": {}
+    },
+    "v_clearance_sale": {
+      "key": "v_clearance_sale",
+      "name": "Clearance Sale",
+      "order": 3,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 25
+      }
+    },
+    "v_hone": {
+      "key": "v_hone",
+      "name": "Hone",
+      "order": 5,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 2
+      }
+    },
+    "v_reroll_surplus": {
+      "key": "v_reroll_surplus",
+      "name": "Reroll Surplus",
+      "order": 7,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 2
+      }
+    },
+    "v_crystal_ball": {
+      "key": "v_crystal_ball",
+      "name": "Crystal Ball",
+      "order": 9,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 3
+      }
+    },
+    "v_telescope": {
+      "key": "v_telescope",
+      "name": "Telescope",
+      "order": 11,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 3
+      }
+    },
+    "v_grabber": {
+      "key": "v_grabber",
+      "name": "Grabber",
+      "order": 13,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 1
+      }
+    },
+    "v_wasteful": {
+      "key": "v_wasteful",
+      "name": "Wasteful",
+      "order": 15,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 1
+      }
+    },
+    "v_tarot_merchant": {
+      "key": "v_tarot_merchant",
+      "name": "Tarot Merchant",
+      "order": 17,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 2.4,
+        "extra_disp": 2
+      }
+    },
+    "v_planet_merchant": {
+      "key": "v_planet_merchant",
+      "name": "Planet Merchant",
+      "order": 19,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 2.4,
+        "extra_disp": 2
+      }
+    },
+    "v_seed_money": {
+      "key": "v_seed_money",
+      "name": "Seed Money",
+      "order": 21,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 50
+      }
+    },
+    "v_blank": {
+      "key": "v_blank",
+      "name": "Blank",
+      "order": 23,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 5
+      }
+    },
+    "v_magic_trick": {
+      "key": "v_magic_trick",
+      "name": "Magic Trick",
+      "order": 25,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 4
+      }
+    },
+    "v_hieroglyph": {
+      "key": "v_hieroglyph",
+      "name": "Hieroglyph",
+      "order": 27,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 1
+      }
+    },
+    "v_directors_cut": {
+      "key": "v_directors_cut",
+      "name": "Director's Cut",
+      "order": 29,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 10
+      }
+    },
+    "v_paint_brush": {
+      "key": "v_paint_brush",
+      "name": "Paint Brush",
+      "order": 31,
+      "cost": 10,
+      "requires": [],
+      "config": {
+        "extra": 1
+      }
+    },
+    "v_overstock_plus": {
+      "key": "v_overstock_plus",
+      "name": "Overstock Plus",
+      "order": 2,
+      "cost": 10,
+      "requires": [
+        "v_overstock_norm"
+      ],
+      "config": {}
+    },
+    "v_liquidation": {
+      "key": "v_liquidation",
+      "name": "Liquidation",
+      "order": 4,
+      "cost": 10,
+      "requires": [
+        "v_clearance_sale"
+      ],
+      "config": {
+        "extra": 50
+      }
+    },
+    "v_glow_up": {
+      "key": "v_glow_up",
+      "name": "Glow Up",
+      "order": 6,
+      "cost": 10,
+      "requires": [
+        "v_hone"
+      ],
+      "config": {
+        "extra": 4
+      }
+    },
+    "v_reroll_glut": {
+      "key": "v_reroll_glut",
+      "name": "Reroll Glut",
+      "order": 8,
+      "cost": 10,
+      "requires": [
+        "v_reroll_surplus"
+      ],
+      "config": {
+        "extra": 2
+      }
+    },
+    "v_omen_globe": {
+      "key": "v_omen_globe",
+      "name": "Omen Globe",
+      "order": 10,
+      "cost": 10,
+      "requires": [
+        "v_crystal_ball"
+      ],
+      "config": {
+        "extra": 4
+      }
+    },
+    "v_observatory": {
+      "key": "v_observatory",
+      "name": "Observatory",
+      "order": 12,
+      "cost": 10,
+      "requires": [
+        "v_telescope"
+      ],
+      "config": {
+        "extra": 1.5
+      }
+    },
+    "v_nacho_tong": {
+      "key": "v_nacho_tong",
+      "name": "Nacho Tong",
+      "order": 14,
+      "cost": 10,
+      "requires": [
+        "v_grabber"
+      ],
+      "config": {
+        "extra": 1
+      }
+    },
+    "v_recyclomancy": {
+      "key": "v_recyclomancy",
+      "name": "Recyclomancy",
+      "order": 16,
+      "cost": 10,
+      "requires": [
+        "v_wasteful"
+      ],
+      "config": {
+        "extra": 1
+      }
+    },
+    "v_tarot_tycoon": {
+      "key": "v_tarot_tycoon",
+      "name": "Tarot Tycoon",
+      "order": 18,
+      "cost": 10,
+      "requires": [
+        "v_tarot_merchant"
+      ],
+      "config": {
+        "extra": 8.0,
+        "extra_disp": 4
+      }
+    },
+    "v_planet_tycoon": {
+      "key": "v_planet_tycoon",
+      "name": "Planet Tycoon",
+      "order": 20,
+      "cost": 10,
+      "requires": [
+        "v_planet_merchant"
+      ],
+      "config": {
+        "extra": 8.0,
+        "extra_disp": 4
+      }
+    },
+    "v_money_tree": {
+      "key": "v_money_tree",
+      "name": "Money Tree",
+      "order": 22,
+      "cost": 10,
+      "requires": [
+        "v_seed_money"
+      ],
+      "config": {
+        "extra": 100
+      }
+    },
+    "v_antimatter": {
+      "key": "v_antimatter",
+      "name": "Antimatter",
+      "order": 24,
+      "cost": 10,
+      "requires": [
+        "v_blank"
+      ],
+      "config": {
+        "extra": 15
+      }
+    },
+    "v_illusion": {
+      "key": "v_illusion",
+      "name": "Illusion",
+      "order": 26,
+      "cost": 10,
+      "requires": [
+        "v_magic_trick"
+      ],
+      "config": {
+        "extra": 4
+      }
+    },
+    "v_petroglyph": {
+      "key": "v_petroglyph",
+      "name": "Petroglyph",
+      "order": 28,
+      "cost": 10,
+      "requires": [
+        "v_hieroglyph"
+      ],
+      "config": {
+        "extra": 1
+      }
+    },
+    "v_retcon": {
+      "key": "v_retcon",
+      "name": "Retcon",
+      "order": 30,
+      "cost": 10,
+      "requires": [
+        "v_directors_cut"
+      ],
+      "config": {
+        "extra": 10
+      }
+    },
+    "v_palette": {
+      "key": "v_palette",
+      "name": "Palette",
+      "order": 32,
+      "cost": 10,
+      "requires": [
+        "v_paint_brush"
+      ],
+      "config": {
+        "extra": 1
+      }
+    }
+  },
+  "tarots": {
+    "c_fool": {
+      "key": "c_fool",
+      "name": "The Fool",
+      "set": "Tarot",
+      "order": 1,
+      "cost": 3,
+      "config": {}
+    },
+    "c_magician": {
+      "key": "c_magician",
+      "name": "The Magician",
+      "set": "Tarot",
+      "order": 2,
+      "cost": 3,
+      "config": {
+        "mod_conv": "m_lucky",
+        "max_highlighted": 2
+      }
+    },
+    "c_high_priestess": {
+      "key": "c_high_priestess",
+      "name": "The High Priestess",
+      "set": "Tarot",
+      "order": 3,
+      "cost": 3,
+      "config": {
+        "planets": 2
+      }
+    },
+    "c_empress": {
+      "key": "c_empress",
+      "name": "The Empress",
+      "set": "Tarot",
+      "order": 4,
+      "cost": 3,
+      "config": {
+        "mod_conv": "m_mult",
+        "max_highlighted": 2
+      }
+    },
+    "c_emperor": {
+      "key": "c_emperor",
+      "name": "The Emperor",
+      "set": "Tarot",
+      "order": 5,
+      "cost": 3,
+      "config": {
+        "tarots": 2
+      }
+    },
+    "c_heirophant": {
+      "key": "c_heirophant",
+      "name": "The Hierophant",
+      "set": "Tarot",
+      "order": 6,
+      "cost": 3,
+      "config": {
+        "mod_conv": "m_bonus",
+        "max_highlighted": 2
+      }
+    },
+    "c_lovers": {
+      "key": "c_lovers",
+      "name": "The Lovers",
+      "set": "Tarot",
+      "order": 7,
+      "cost": 3,
+      "config": {
+        "mod_conv": "m_wild",
+        "max_highlighted": 1
+      }
+    },
+    "c_chariot": {
+      "key": "c_chariot",
+      "name": "The Chariot",
+      "set": "Tarot",
+      "order": 8,
+      "cost": 3,
+      "config": {
+        "mod_conv": "m_steel",
+        "max_highlighted": 1
+      }
+    },
+    "c_justice": {
+      "key": "c_justice",
+      "name": "Justice",
+      "set": "Tarot",
+      "order": 9,
+      "cost": 3,
+      "config": {
+        "mod_conv": "m_glass",
+        "max_highlighted": 1
+      }
+    },
+    "c_hermit": {
+      "key": "c_hermit",
+      "name": "The Hermit",
+      "set": "Tarot",
+      "order": 10,
+      "cost": 3,
+      "config": {
+        "extra": 20
+      }
+    },
+    "c_wheel_of_fortune": {
+      "key": "c_wheel_of_fortune",
+      "name": "The Wheel of Fortune",
+      "set": "Tarot",
+      "order": 11,
+      "cost": 3,
+      "config": {
+        "extra": 4
+      }
+    },
+    "c_strength": {
+      "key": "c_strength",
+      "name": "Strength",
+      "set": "Tarot",
+      "order": 12,
+      "cost": 3,
+      "config": {
+        "mod_conv": "up_rank",
+        "max_highlighted": 2
+      }
+    },
+    "c_hanged_man": {
+      "key": "c_hanged_man",
+      "name": "The Hanged Man",
+      "set": "Tarot",
+      "order": 13,
+      "cost": 3,
+      "config": {
+        "remove_card": true,
+        "max_highlighted": 2
+      }
+    },
+    "c_death": {
+      "key": "c_death",
+      "name": "Death",
+      "set": "Tarot",
+      "order": 14,
+      "cost": 3,
+      "config": {
+        "mod_conv": "card",
+        "max_highlighted": 2,
+        "min_highlighted": 2
+      }
+    },
+    "c_temperance": {
+      "key": "c_temperance",
+      "name": "Temperance",
+      "set": "Tarot",
+      "order": 15,
+      "cost": 3,
+      "config": {
+        "extra": 50
+      }
+    },
+    "c_devil": {
+      "key": "c_devil",
+      "name": "The Devil",
+      "set": "Tarot",
+      "order": 16,
+      "cost": 3,
+      "config": {
+        "mod_conv": "m_gold",
+        "max_highlighted": 1
+      }
+    },
+    "c_tower": {
+      "key": "c_tower",
+      "name": "The Tower",
+      "set": "Tarot",
+      "order": 17,
+      "cost": 3,
+      "config": {
+        "mod_conv": "m_stone",
+        "max_highlighted": 1
+      }
+    },
+    "c_star": {
+      "key": "c_star",
+      "name": "The Star",
+      "set": "Tarot",
+      "order": 18,
+      "cost": 3,
+      "config": {
+        "suit_conv": "Diamonds",
+        "max_highlighted": 3
+      }
+    },
+    "c_moon": {
+      "key": "c_moon",
+      "name": "The Moon",
+      "set": "Tarot",
+      "order": 19,
+      "cost": 3,
+      "config": {
+        "suit_conv": "Clubs",
+        "max_highlighted": 3
+      }
+    },
+    "c_sun": {
+      "key": "c_sun",
+      "name": "The Sun",
+      "set": "Tarot",
+      "order": 20,
+      "cost": 3,
+      "config": {
+        "suit_conv": "Hearts",
+        "max_highlighted": 3
+      }
+    },
+    "c_judgement": {
+      "key": "c_judgement",
+      "name": "Judgement",
+      "set": "Tarot",
+      "order": 21,
+      "cost": 3,
+      "config": {}
+    },
+    "c_world": {
+      "key": "c_world",
+      "name": "The World",
+      "set": "Tarot",
+      "order": 22,
+      "cost": 3,
+      "config": {
+        "suit_conv": "Spades",
+        "max_highlighted": 3
+      }
+    }
+  },
+  "planets": {
+    "c_mercury": {
+      "key": "c_mercury",
+      "name": "Mercury",
+      "set": "Planet",
+      "order": 1,
+      "cost": 3,
+      "config": {
+        "hand_type": "Pair"
+      }
+    },
+    "c_venus": {
+      "key": "c_venus",
+      "name": "Venus",
+      "set": "Planet",
+      "order": 2,
+      "cost": 3,
+      "config": {
+        "hand_type": "Three of a Kind"
+      }
+    },
+    "c_earth": {
+      "key": "c_earth",
+      "name": "Earth",
+      "set": "Planet",
+      "order": 3,
+      "cost": 3,
+      "config": {
+        "hand_type": "Full House"
+      }
+    },
+    "c_mars": {
+      "key": "c_mars",
+      "name": "Mars",
+      "set": "Planet",
+      "order": 4,
+      "cost": 3,
+      "config": {
+        "hand_type": "Four of a Kind"
+      }
+    },
+    "c_jupiter": {
+      "key": "c_jupiter",
+      "name": "Jupiter",
+      "set": "Planet",
+      "order": 5,
+      "cost": 3,
+      "config": {
+        "hand_type": "Flush"
+      }
+    },
+    "c_saturn": {
+      "key": "c_saturn",
+      "name": "Saturn",
+      "set": "Planet",
+      "order": 6,
+      "cost": 3,
+      "config": {
+        "hand_type": "Straight"
+      }
+    },
+    "c_uranus": {
+      "key": "c_uranus",
+      "name": "Uranus",
+      "set": "Planet",
+      "order": 7,
+      "cost": 3,
+      "config": {
+        "hand_type": "Two Pair"
+      }
+    },
+    "c_neptune": {
+      "key": "c_neptune",
+      "name": "Neptune",
+      "set": "Planet",
+      "order": 8,
+      "cost": 3,
+      "config": {
+        "hand_type": "Straight Flush"
+      }
+    },
+    "c_pluto": {
+      "key": "c_pluto",
+      "name": "Pluto",
+      "set": "Planet",
+      "order": 9,
+      "cost": 3,
+      "config": {
+        "hand_type": "High Card"
+      }
+    },
+    "c_planet_x": {
+      "key": "c_planet_x",
+      "name": "Planet X",
+      "set": "Planet",
+      "order": 10,
+      "cost": 3,
+      "config": {
+        "hand_type": "Five of a Kind",
+        "softlock": true
+      }
+    },
+    "c_ceres": {
+      "key": "c_ceres",
+      "name": "Ceres",
+      "set": "Planet",
+      "order": 11,
+      "cost": 3,
+      "config": {
+        "hand_type": "Flush House",
+        "softlock": true
+      }
+    },
+    "c_eris": {
+      "key": "c_eris",
+      "name": "Eris",
+      "set": "Planet",
+      "order": 12,
+      "cost": 3,
+      "config": {
+        "hand_type": "Flush Five",
+        "softlock": true
+      }
+    }
+  },
+  "spectrals": {
+    "c_familiar": {
+      "key": "c_familiar",
+      "name": "Familiar",
+      "set": "Spectral",
+      "order": 1,
+      "cost": 4,
+      "config": {
+        "remove_card": true,
+        "extra": 3
+      }
+    },
+    "c_grim": {
+      "key": "c_grim",
+      "name": "Grim",
+      "set": "Spectral",
+      "order": 2,
+      "cost": 4,
+      "config": {
+        "remove_card": true,
+        "extra": 2
+      }
+    },
+    "c_incantation": {
+      "key": "c_incantation",
+      "name": "Incantation",
+      "set": "Spectral",
+      "order": 3,
+      "cost": 4,
+      "config": {
+        "remove_card": true,
+        "extra": 4
+      }
+    },
+    "c_talisman": {
+      "key": "c_talisman",
+      "name": "Talisman",
+      "set": "Spectral",
+      "order": 4,
+      "cost": 4,
+      "config": {
+        "extra": "Gold",
+        "max_highlighted": 1
+      }
+    },
+    "c_aura": {
+      "key": "c_aura",
+      "name": "Aura",
+      "set": "Spectral",
+      "order": 5,
+      "cost": 4,
+      "config": {}
+    },
+    "c_wraith": {
+      "key": "c_wraith",
+      "name": "Wraith",
+      "set": "Spectral",
+      "order": 6,
+      "cost": 4,
+      "config": {}
+    },
+    "c_sigil": {
+      "key": "c_sigil",
+      "name": "Sigil",
+      "set": "Spectral",
+      "order": 7,
+      "cost": 4,
+      "config": {}
+    },
+    "c_ouija": {
+      "key": "c_ouija",
+      "name": "Ouija",
+      "set": "Spectral",
+      "order": 8,
+      "cost": 4,
+      "config": {}
+    },
+    "c_ectoplasm": {
+      "key": "c_ectoplasm",
+      "name": "Ectoplasm",
+      "set": "Spectral",
+      "order": 9,
+      "cost": 4,
+      "config": {}
+    },
+    "c_immolate": {
+      "key": "c_immolate",
+      "name": "Immolate",
+      "set": "Spectral",
+      "order": 10,
+      "cost": 4,
+      "config": {
+        "remove_card": true,
+        "extra": {
+          "destroy": 5,
+          "dollars": 20
+        }
+      }
+    },
+    "c_ankh": {
+      "key": "c_ankh",
+      "name": "Ankh",
+      "set": "Spectral",
+      "order": 11,
+      "cost": 4,
+      "config": {
+        "extra": 2
+      }
+    },
+    "c_deja_vu": {
+      "key": "c_deja_vu",
+      "name": "Deja Vu",
+      "set": "Spectral",
+      "order": 12,
+      "cost": 4,
+      "config": {
+        "extra": "Red",
+        "max_highlighted": 1
+      }
+    },
+    "c_hex": {
+      "key": "c_hex",
+      "name": "Hex",
+      "set": "Spectral",
+      "order": 13,
+      "cost": 4,
+      "config": {
+        "extra": 2
+      }
+    },
+    "c_trance": {
+      "key": "c_trance",
+      "name": "Trance",
+      "set": "Spectral",
+      "order": 14,
+      "cost": 4,
+      "config": {
+        "extra": "Blue",
+        "max_highlighted": 1
+      }
+    },
+    "c_medium": {
+      "key": "c_medium",
+      "name": "Medium",
+      "set": "Spectral",
+      "order": 15,
+      "cost": 4,
+      "config": {
+        "extra": "Purple",
+        "max_highlighted": 1
+      }
+    },
+    "c_cryptid": {
+      "key": "c_cryptid",
+      "name": "Cryptid",
+      "set": "Spectral",
+      "order": 16,
+      "cost": 4,
+      "config": {
+        "extra": 2,
+        "max_highlighted": 1
+      }
+    },
+    "c_soul": {
+      "key": "c_soul",
+      "name": "The Soul",
+      "set": "Spectral",
+      "order": 17,
+      "cost": 4,
+      "config": {}
+    },
+    "c_black_hole": {
+      "key": "c_black_hole",
+      "name": "Black Hole",
+      "set": "Spectral",
+      "order": 18,
+      "cost": 4,
+      "config": {}
+    }
+  },
+  "boosters": {
+    "p_arcana_normal_1": {
+      "key": "p_arcana_normal_1",
+      "name": "Arcana Pack",
+      "order": 1,
+      "cost": 4,
+      "weight": 1.0,
+      "kind": "Arcana",
+      "extra": 3,
+      "choose": 1
+    },
+    "p_arcana_normal_2": {
+      "key": "p_arcana_normal_2",
+      "name": "Arcana Pack",
+      "order": 2,
+      "cost": 4,
+      "weight": 1.0,
+      "kind": "Arcana",
+      "extra": 3,
+      "choose": 1
+    },
+    "p_arcana_normal_3": {
+      "key": "p_arcana_normal_3",
+      "name": "Arcana Pack",
+      "order": 3,
+      "cost": 4,
+      "weight": 1.0,
+      "kind": "Arcana",
+      "extra": 3,
+      "choose": 1
+    },
+    "p_arcana_normal_4": {
+      "key": "p_arcana_normal_4",
+      "name": "Arcana Pack",
+      "order": 4,
+      "cost": 4,
+      "weight": 1.0,
+      "kind": "Arcana",
+      "extra": 3,
+      "choose": 1
+    },
+    "p_arcana_jumbo_1": {
+      "key": "p_arcana_jumbo_1",
+      "name": "Jumbo Arcana Pack",
+      "order": 5,
+      "cost": 6,
+      "weight": 1.0,
+      "kind": "Arcana",
+      "extra": 5,
+      "choose": 1
+    },
+    "p_arcana_jumbo_2": {
+      "key": "p_arcana_jumbo_2",
+      "name": "Jumbo Arcana Pack",
+      "order": 6,
+      "cost": 6,
+      "weight": 1.0,
+      "kind": "Arcana",
+      "extra": 5,
+      "choose": 1
+    },
+    "p_arcana_mega_1": {
+      "key": "p_arcana_mega_1",
+      "name": "Mega Arcana Pack",
+      "order": 7,
+      "cost": 8,
+      "weight": 0.25,
+      "kind": "Arcana",
+      "extra": 5,
+      "choose": 2
+    },
+    "p_arcana_mega_2": {
+      "key": "p_arcana_mega_2",
+      "name": "Mega Arcana Pack",
+      "order": 8,
+      "cost": 8,
+      "weight": 0.25,
+      "kind": "Arcana",
+      "extra": 5,
+      "choose": 2
+    },
+    "p_celestial_normal_1": {
+      "key": "p_celestial_normal_1",
+      "name": "Celestial Pack",
+      "order": 9,
+      "cost": 4,
+      "weight": 1.0,
+      "kind": "Celestial",
+      "extra": 3,
+      "choose": 1
+    },
+    "p_celestial_normal_2": {
+      "key": "p_celestial_normal_2",
+      "name": "Celestial Pack",
+      "order": 10,
+      "cost": 4,
+      "weight": 1.0,
+      "kind": "Celestial",
+      "extra": 3,
+      "choose": 1
+    },
+    "p_celestial_normal_3": {
+      "key": "p_celestial_normal_3",
+      "name": "Celestial Pack",
+      "order": 11,
+      "cost": 4,
+      "weight": 1.0,
+      "kind": "Celestial",
+      "extra": 3,
+      "choose": 1
+    },
+    "p_celestial_normal_4": {
+      "key": "p_celestial_normal_4",
+      "name": "Celestial Pack",
+      "order": 12,
+      "cost": 4,
+      "weight": 1.0,
+      "kind": "Celestial",
+      "extra": 3,
+      "choose": 1
+    },
+    "p_celestial_jumbo_1": {
+      "key": "p_celestial_jumbo_1",
+      "name": "Jumbo Celestial Pack",
+      "order": 13,
+      "cost": 6,
+      "weight": 1.0,
+      "kind": "Celestial",
+      "extra": 5,
+      "choose": 1
+    },
+    "p_celestial_jumbo_2": {
+      "key": "p_celestial_jumbo_2",
+      "name": "Jumbo Celestial Pack",
+      "order": 14,
+      "cost": 6,
+      "weight": 1.0,
+      "kind": "Celestial",
+      "extra": 5,
+      "choose": 1
+    },
+    "p_celestial_mega_1": {
+      "key": "p_celestial_mega_1",
+      "name": "Mega Celestial Pack",
+      "order": 15,
+      "cost": 8,
+      "weight": 0.25,
+      "kind": "Celestial",
+      "extra": 5,
+      "choose": 2
+    },
+    "p_celestial_mega_2": {
+      "key": "p_celestial_mega_2",
+      "name": "Mega Celestial Pack",
+      "order": 16,
+      "cost": 8,
+      "weight": 0.25,
+      "kind": "Celestial",
+      "extra": 5,
+      "choose": 2
+    },
+    "p_spectral_normal_1": {
+      "key": "p_spectral_normal_1",
+      "name": "Spectral Pack",
+      "order": 29,
+      "cost": 4,
+      "weight": 0.3,
+      "kind": "Spectral",
+      "extra": 2,
+      "choose": 1
+    },
+    "p_spectral_normal_2": {
+      "key": "p_spectral_normal_2",
+      "name": "Spectral Pack",
+      "order": 30,
+      "cost": 4,
+      "weight": 0.3,
+      "kind": "Spectral",
+      "extra": 2,
+      "choose": 1
+    },
+    "p_spectral_jumbo_1": {
+      "key": "p_spectral_jumbo_1",
+      "name": "Jumbo Spectral Pack",
+      "order": 31,
+      "cost": 6,
+      "weight": 0.3,
+      "kind": "Spectral",
+      "extra": 4,
+      "choose": 1
+    },
+    "p_spectral_mega_1": {
+      "key": "p_spectral_mega_1",
+      "name": "Mega Spectral Pack",
+      "order": 32,
+      "cost": 8,
+      "weight": 0.07,
+      "kind": "Spectral",
+      "extra": 4,
+      "choose": 2
+    },
+    "p_standard_normal_1": {
+      "key": "p_standard_normal_1",
+      "name": "Standard Pack",
+      "order": 17,
+      "cost": 4,
+      "weight": 1.0,
+      "kind": "Standard",
+      "extra": 3,
+      "choose": 1
+    },
+    "p_standard_normal_2": {
+      "key": "p_standard_normal_2",
+      "name": "Standard Pack",
+      "order": 18,
+      "cost": 4,
+      "weight": 1.0,
+      "kind": "Standard",
+      "extra": 3,
+      "choose": 1
+    },
+    "p_standard_normal_3": {
+      "key": "p_standard_normal_3",
+      "name": "Standard Pack",
+      "order": 19,
+      "cost": 4,
+      "weight": 1.0,
+      "kind": "Standard",
+      "extra": 3,
+      "choose": 1
+    },
+    "p_standard_normal_4": {
+      "key": "p_standard_normal_4",
+      "name": "Standard Pack",
+      "order": 20,
+      "cost": 4,
+      "weight": 1.0,
+      "kind": "Standard",
+      "extra": 3,
+      "choose": 1
+    },
+    "p_standard_jumbo_1": {
+      "key": "p_standard_jumbo_1",
+      "name": "Jumbo Standard Pack",
+      "order": 21,
+      "cost": 6,
+      "weight": 1.0,
+      "kind": "Standard",
+      "extra": 5,
+      "choose": 1
+    },
+    "p_standard_jumbo_2": {
+      "key": "p_standard_jumbo_2",
+      "name": "Jumbo Standard Pack",
+      "order": 22,
+      "cost": 6,
+      "weight": 1.0,
+      "kind": "Standard",
+      "extra": 5,
+      "choose": 1
+    },
+    "p_standard_mega_1": {
+      "key": "p_standard_mega_1",
+      "name": "Mega Standard Pack",
+      "order": 23,
+      "cost": 8,
+      "weight": 0.25,
+      "kind": "Standard",
+      "extra": 5,
+      "choose": 2
+    },
+    "p_standard_mega_2": {
+      "key": "p_standard_mega_2",
+      "name": "Mega Standard Pack",
+      "order": 24,
+      "cost": 8,
+      "weight": 0.25,
+      "kind": "Standard",
+      "extra": 5,
+      "choose": 2
+    },
+    "p_buffoon_normal_1": {
+      "key": "p_buffoon_normal_1",
+      "name": "Buffoon Pack",
+      "order": 25,
+      "cost": 4,
+      "weight": 0.6,
+      "kind": "Buffoon",
+      "extra": 2,
+      "choose": 1
+    },
+    "p_buffoon_normal_2": {
+      "key": "p_buffoon_normal_2",
+      "name": "Buffoon Pack",
+      "order": 26,
+      "cost": 4,
+      "weight": 0.6,
+      "kind": "Buffoon",
+      "extra": 2,
+      "choose": 1
+    },
+    "p_buffoon_jumbo_1": {
+      "key": "p_buffoon_jumbo_1",
+      "name": "Jumbo Buffoon Pack",
+      "order": 27,
+      "cost": 6,
+      "weight": 0.6,
+      "kind": "Buffoon",
+      "extra": 4,
+      "choose": 1
+    },
+    "p_buffoon_mega_1": {
+      "key": "p_buffoon_mega_1",
+      "name": "Mega Buffoon Pack",
+      "order": 28,
+      "cost": 8,
+      "weight": 0.15,
+      "kind": "Buffoon",
+      "extra": 4,
+      "choose": 2
+    }
+  },
+  "blinds": {
+    "bl_small": {
+      "key": "bl_small",
+      "name": "Small Blind",
+      "order": 1,
+      "dollars": 3,
+      "mult": 1.0,
+      "boss": {},
+      "debuff": {}
+    },
+    "bl_big": {
+      "key": "bl_big",
+      "name": "Big Blind",
+      "order": 2,
+      "dollars": 4,
+      "mult": 1.5,
+      "boss": {},
+      "debuff": {}
+    },
+    "bl_ox": {
+      "key": "bl_ox",
+      "name": "The Ox",
+      "order": 4,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 6,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_hook": {
+      "key": "bl_hook",
+      "name": "The Hook",
+      "order": 3,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 1,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_mouth": {
+      "key": "bl_mouth",
+      "name": "The Mouth",
+      "order": 17,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 2,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_fish": {
+      "key": "bl_fish",
+      "name": "The Fish",
+      "order": 10,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 2,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_club": {
+      "key": "bl_club",
+      "name": "The Club",
+      "order": 9,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 1,
+        "max": 10
+      },
+      "debuff": {
+        "suit": "Clubs"
+      }
+    },
+    "bl_manacle": {
+      "key": "bl_manacle",
+      "name": "The Manacle",
+      "order": 15,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 1,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_tooth": {
+      "key": "bl_tooth",
+      "name": "The Tooth",
+      "order": 23,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 3,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_wall": {
+      "key": "bl_wall",
+      "name": "The Wall",
+      "order": 6,
+      "dollars": 5,
+      "mult": 4.0,
+      "boss": {
+        "min": 2,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_house": {
+      "key": "bl_house",
+      "name": "The House",
+      "order": 5,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 2,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_mark": {
+      "key": "bl_mark",
+      "name": "The Mark",
+      "order": 25,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 2,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_final_bell": {
+      "key": "bl_final_bell",
+      "name": "Cerulean Bell",
+      "order": 30,
+      "dollars": 8,
+      "mult": 2.0,
+      "boss": {
+        "showdown": true,
+        "min": 10,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_wheel": {
+      "key": "bl_wheel",
+      "name": "The Wheel",
+      "order": 7,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 2,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_arm": {
+      "key": "bl_arm",
+      "name": "The Arm",
+      "order": 8,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 2,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_psychic": {
+      "key": "bl_psychic",
+      "name": "The Psychic",
+      "order": 11,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 1,
+        "max": 10
+      },
+      "debuff": {
+        "h_size_ge": 5
+      }
+    },
+    "bl_goad": {
+      "key": "bl_goad",
+      "name": "The Goad",
+      "order": 12,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 1,
+        "max": 10
+      },
+      "debuff": {
+        "suit": "Spades"
+      }
+    },
+    "bl_water": {
+      "key": "bl_water",
+      "name": "The Water",
+      "order": 13,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 2,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_eye": {
+      "key": "bl_eye",
+      "name": "The Eye",
+      "order": 16,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 3,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_plant": {
+      "key": "bl_plant",
+      "name": "The Plant",
+      "order": 18,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 4,
+        "max": 10
+      },
+      "debuff": {
+        "is_face": "face"
+      }
+    },
+    "bl_needle": {
+      "key": "bl_needle",
+      "name": "The Needle",
+      "order": 21,
+      "dollars": 5,
+      "mult": 1.0,
+      "boss": {
+        "min": 2,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_head": {
+      "key": "bl_head",
+      "name": "The Head",
+      "order": 22,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 1,
+        "max": 10
+      },
+      "debuff": {
+        "suit": "Hearts"
+      }
+    },
+    "bl_final_leaf": {
+      "key": "bl_final_leaf",
+      "name": "Verdant Leaf",
+      "order": 27,
+      "dollars": 8,
+      "mult": 2.0,
+      "boss": {
+        "showdown": true,
+        "min": 10,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_final_vessel": {
+      "key": "bl_final_vessel",
+      "name": "Violet Vessel",
+      "order": 28,
+      "dollars": 8,
+      "mult": 6.0,
+      "boss": {
+        "showdown": true,
+        "min": 10,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_window": {
+      "key": "bl_window",
+      "name": "The Window",
+      "order": 14,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 1,
+        "max": 10
+      },
+      "debuff": {
+        "suit": "Diamonds"
+      }
+    },
+    "bl_serpent": {
+      "key": "bl_serpent",
+      "name": "The Serpent",
+      "order": 19,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 5,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_pillar": {
+      "key": "bl_pillar",
+      "name": "The Pillar",
+      "order": 20,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 1,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_flint": {
+      "key": "bl_flint",
+      "name": "The Flint",
+      "order": 24,
+      "dollars": 5,
+      "mult": 2.0,
+      "boss": {
+        "min": 2,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_final_acorn": {
+      "key": "bl_final_acorn",
+      "name": "Amber Acorn",
+      "order": 26,
+      "dollars": 8,
+      "mult": 2.0,
+      "boss": {
+        "showdown": true,
+        "min": 10,
+        "max": 10
+      },
+      "debuff": {}
+    },
+    "bl_final_heart": {
+      "key": "bl_final_heart",
+      "name": "Crimson Heart",
+      "order": 29,
+      "dollars": 8,
+      "mult": 2.0,
+      "boss": {
+        "showdown": true,
+        "min": 10,
+        "max": 10
+      },
+      "debuff": {}
+    }
+  },
+  "tags": {
+    "tag_uncommon": {
+      "key": "tag_uncommon",
+      "name": "Uncommon Tag",
+      "order": 1,
+      "min_ante": null,
+      "config": {
+        "type": "store_joker_create"
+      }
+    },
+    "tag_rare": {
+      "key": "tag_rare",
+      "name": "Rare Tag",
+      "order": 2,
+      "min_ante": null,
+      "config": {
+        "type": "store_joker_create",
+        "odds": 3
+      }
+    },
+    "tag_negative": {
+      "key": "tag_negative",
+      "name": "Negative Tag",
+      "order": 3,
+      "min_ante": 2,
+      "config": {
+        "type": "store_joker_modify",
+        "edition": "negative",
+        "odds": 5
+      }
+    },
+    "tag_foil": {
+      "key": "tag_foil",
+      "name": "Foil Tag",
+      "order": 4,
+      "min_ante": null,
+      "config": {
+        "type": "store_joker_modify",
+        "edition": "foil",
+        "odds": 2
+      }
+    },
+    "tag_holo": {
+      "key": "tag_holo",
+      "name": "Holographic Tag",
+      "order": 5,
+      "min_ante": null,
+      "config": {
+        "type": "store_joker_modify",
+        "edition": "holo",
+        "odds": 3
+      }
+    },
+    "tag_polychrome": {
+      "key": "tag_polychrome",
+      "name": "Polychrome Tag",
+      "order": 6,
+      "min_ante": null,
+      "config": {
+        "type": "store_joker_modify",
+        "edition": "polychrome",
+        "odds": 4
+      }
+    },
+    "tag_investment": {
+      "key": "tag_investment",
+      "name": "Investment Tag",
+      "order": 7,
+      "min_ante": null,
+      "config": {
+        "type": "eval",
+        "dollars": 25
+      }
+    },
+    "tag_voucher": {
+      "key": "tag_voucher",
+      "name": "Voucher Tag",
+      "order": 8,
+      "min_ante": null,
+      "config": {
+        "type": "voucher_add"
+      }
+    },
+    "tag_boss": {
+      "key": "tag_boss",
+      "name": "Boss Tag",
+      "order": 9,
+      "min_ante": null,
+      "config": {
+        "type": "new_blind_choice"
+      }
+    },
+    "tag_standard": {
+      "key": "tag_standard",
+      "name": "Standard Tag",
+      "order": 10,
+      "min_ante": 2,
+      "config": {
+        "type": "new_blind_choice"
+      }
+    },
+    "tag_charm": {
+      "key": "tag_charm",
+      "name": "Charm Tag",
+      "order": 11,
+      "min_ante": null,
+      "config": {
+        "type": "new_blind_choice"
+      }
+    },
+    "tag_meteor": {
+      "key": "tag_meteor",
+      "name": "Meteor Tag",
+      "order": 12,
+      "min_ante": 2,
+      "config": {
+        "type": "new_blind_choice"
+      }
+    },
+    "tag_buffoon": {
+      "key": "tag_buffoon",
+      "name": "Buffoon Tag",
+      "order": 13,
+      "min_ante": 2,
+      "config": {
+        "type": "new_blind_choice"
+      }
+    },
+    "tag_handy": {
+      "key": "tag_handy",
+      "name": "Handy Tag",
+      "order": 14,
+      "min_ante": 2,
+      "config": {
+        "type": "immediate",
+        "dollars_per_hand": 1
+      }
+    },
+    "tag_garbage": {
+      "key": "tag_garbage",
+      "name": "Garbage Tag",
+      "order": 15,
+      "min_ante": 2,
+      "config": {
+        "type": "immediate",
+        "dollars_per_discard": 1
+      }
+    },
+    "tag_ethereal": {
+      "key": "tag_ethereal",
+      "name": "Ethereal Tag",
+      "order": 16,
+      "min_ante": 2,
+      "config": {
+        "type": "new_blind_choice"
+      }
+    },
+    "tag_coupon": {
+      "key": "tag_coupon",
+      "name": "Coupon Tag",
+      "order": 17,
+      "min_ante": null,
+      "config": {
+        "type": "shop_final_pass"
+      }
+    },
+    "tag_double": {
+      "key": "tag_double",
+      "name": "Double Tag",
+      "order": 18,
+      "min_ante": null,
+      "config": {
+        "type": "tag_add"
+      }
+    },
+    "tag_juggle": {
+      "key": "tag_juggle",
+      "name": "Juggle Tag",
+      "order": 19,
+      "min_ante": null,
+      "config": {
+        "type": "round_start_bonus",
+        "h_size": 3
+      }
+    },
+    "tag_d_six": {
+      "key": "tag_d_six",
+      "name": "D6 Tag",
+      "order": 20,
+      "min_ante": null,
+      "config": {
+        "type": "shop_start"
+      }
+    },
+    "tag_top_up": {
+      "key": "tag_top_up",
+      "name": "Top-up Tag",
+      "order": 21,
+      "min_ante": 2,
+      "config": {
+        "type": "immediate",
+        "spawn_jokers": 2
+      }
+    },
+    "tag_skip": {
+      "key": "tag_skip",
+      "name": "Skip Tag",
+      "order": 22,
+      "min_ante": null,
+      "config": {
+        "type": "immediate",
+        "skip_bonus": 5
+      }
+    },
+    "tag_orbital": {
+      "key": "tag_orbital",
+      "name": "Orbital Tag",
+      "order": 23,
+      "min_ante": 2,
+      "config": {
+        "type": "immediate",
+        "levels": 3
+      }
+    },
+    "tag_economy": {
+      "key": "tag_economy",
+      "name": "Economy Tag",
+      "order": 24,
+      "min_ante": null,
+      "config": {
+        "type": "immediate",
+        "max": 40
+      }
+    }
+  },
+  "base_hands": {
+    "Flush Five": {
+      "name": "Flush Five",
+      "visible": false,
+      "order": 1,
+      "chips": 160,
+      "mult": 16,
+      "l_chips": 50,
+      "l_mult": 3
+    },
+    "Flush House": {
+      "name": "Flush House",
+      "visible": false,
+      "order": 2,
+      "chips": 140,
+      "mult": 14,
+      "l_chips": 40,
+      "l_mult": 4
+    },
+    "Five of a Kind": {
+      "name": "Five of a Kind",
+      "visible": false,
+      "order": 3,
+      "chips": 120,
+      "mult": 12,
+      "l_chips": 35,
+      "l_mult": 3
+    },
+    "Straight Flush": {
+      "name": "Straight Flush",
+      "visible": true,
+      "order": 4,
+      "chips": 100,
+      "mult": 8,
+      "l_chips": 40,
+      "l_mult": 4
+    },
+    "Four of a Kind": {
+      "name": "Four of a Kind",
+      "visible": true,
+      "order": 5,
+      "chips": 60,
+      "mult": 7,
+      "l_chips": 30,
+      "l_mult": 3
+    },
+    "Full House": {
+      "name": "Full House",
+      "visible": true,
+      "order": 6,
+      "chips": 40,
+      "mult": 4,
+      "l_chips": 25,
+      "l_mult": 2
+    },
+    "Flush": {
+      "name": "Flush",
+      "visible": true,
+      "order": 7,
+      "chips": 35,
+      "mult": 4,
+      "l_chips": 15,
+      "l_mult": 2
+    },
+    "Straight": {
+      "name": "Straight",
+      "visible": true,
+      "order": 8,
+      "chips": 30,
+      "mult": 4,
+      "l_chips": 30,
+      "l_mult": 3
+    },
+    "Three of a Kind": {
+      "name": "Three of a Kind",
+      "visible": true,
+      "order": 9,
+      "chips": 30,
+      "mult": 3,
+      "l_chips": 20,
+      "l_mult": 2
+    },
+    "Two Pair": {
+      "name": "Two Pair",
+      "visible": true,
+      "order": 10,
+      "chips": 20,
+      "mult": 2,
+      "l_chips": 20,
+      "l_mult": 1
+    },
+    "Pair": {
+      "name": "Pair",
+      "visible": true,
+      "order": 11,
+      "chips": 10,
+      "mult": 2,
+      "l_chips": 15,
+      "l_mult": 1
+    },
+    "High Card": {
+      "name": "High Card",
+      "visible": true,
+      "order": 12,
+      "chips": 5,
+      "mult": 1,
+      "l_chips": 10,
+      "l_mult": 1
+    }
+  }
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+balatro_ai/engine/_fast_core.c
+balatro_ai/logs/
+balatro_ai/solver_*/checkpoints/data/
+*.npz
+*.log
+video_productions/
+.vscode/
+.idea/

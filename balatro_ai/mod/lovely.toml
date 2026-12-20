@@ -1,0 +1,97 @@
+[manifest]
+version = "1.0.0"
+dump_lua = false
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "conf.lua"
+pattern = "t.window.minheight = 100"
+position = "after"
+payload = '''
+if os.getenv("BALATRO_AI_WIN_W") and os.getenv("BALATRO_AI_WIN_H") then
+    t.window.width = tonumber(os.getenv("BALATRO_AI_WIN_W")) or 800
+    t.window.height = tonumber(os.getenv("BALATRO_AI_WIN_H")) or 600
+    t.window.resizable = true
+    t.window.fullscreen = false
+    t.window.borderless = false
+    t.window.vsync = 0
+    if os.getenv("BALATRO_AI_WIN_X") and os.getenv("BALATRO_AI_WIN_Y") then
+        t.window.x = tonumber(os.getenv("BALATRO_AI_WIN_X"))
+        t.window.y = tonumber(os.getenv("BALATRO_AI_WIN_Y"))
+    end
+end
+'''
+match_indent = true
+times = 1
+
+[[patches]]
+[patches.pattern]
+target = "game.lua"
+pattern = "G.FUNCS.apply_window_changes(true)"
+position = "at"
+payload = '''
+if os.getenv("BALATRO_AI_WIN_W") and os.getenv("BALATRO_AI_WIN_H") then
+    local _bw = tonumber(os.getenv("BALATRO_AI_WIN_W")) or 800
+    local _bh = tonumber(os.getenv("BALATRO_AI_WIN_H")) or 600
+    G.SETTINGS.WINDOW.screenmode = "Windowed"
+    G.SETTINGS.QUEUED_CHANGE.screenmode = "Windowed"
+    G.SETTINGS.WINDOW.vsync = 0
+    pcall(love.window.updateMode, _bw, _bh, {fullscreen = false, borderless = false, resizable = true, vsync = 0})
+    if os.getenv("BALATRO_AI_WIN_X") and os.getenv("BALATRO_AI_WIN_Y") and love.window.setPosition then
+        pcall(love.window.setPosition, tonumber(os.getenv("BALATRO_AI_WIN_X")), tonumber(os.getenv("BALATRO_AI_WIN_Y")))
+    end
+    if love.resize then
+        pcall(love.resize, _bw, _bh)
+    end
+else
+    G.FUNCS.apply_window_changes(true)
+end
+'''
+match_indent = true
+times = 1
+
+[[patches]]
+[patches.module]
+source = "json.lua"
+name = "json"
+before = "main.lua"
+
+[[patches]]
+[patches.module]
+source = "bot_bridge.lua"
+name = "bot_bridge"
+before = "main.lua"
+
+[[patches]]
+[patches.pattern]
+target = "main.lua"
+pattern = "love.mouse.setVisible(false)"
+position = "after"
+payload = '''
+local ok, err = pcall(function()
+    BOT_BRIDGE = require("bot_bridge")
+    BOT_BRIDGE.init()
+end)
+if not ok then
+    print("[BalatroAIBridge] init error: " .. tostring(err))
+end
+'''
+match_indent = true
+times = 1
+
+[[patches]]
+[patches.pattern]
+target = "main.lua"
+pattern = "G:update(dt)"
+position = "after"
+payload = '''
+if BOT_BRIDGE then
+    local ok, err = pcall(BOT_BRIDGE.update, dt)
+    if not ok then
+        print("[BalatroAIBridge] update error: " .. tostring(err))
+    end
+end
+'''
+match_indent = true
+times = 1
